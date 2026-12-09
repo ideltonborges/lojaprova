@@ -113,6 +113,10 @@ body {
     transform: scale(0.98);
 }
 
+.btn-bloco {
+    width: 100%;
+}
+
 .btn-primary {
     background-color: #3498db;
     color: #ffffff;

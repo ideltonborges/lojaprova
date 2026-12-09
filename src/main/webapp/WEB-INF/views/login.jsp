@@ -1,4 +1,4 @@
-<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<%@ page contentType="text/html;charset=UTF-8" pageEncoding="UTF-8" language="java" %>
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <!DOCTYPE html>
 <html lang="pt-BR">
@@ -10,17 +10,18 @@
 </head>
 <body>
 
-<header class="topo">
-    <div class="container topo-conteudo">
+<header class="header">
+    <div class="container nav-container">
         <div>
-            <h1>Loja Web</h1>
-            <span>Programação para Web I</span>
+            <a href="${pageContext.request.contextPath}/" class="logo">Loja Web</a>
+            <span class="subtitulo-header">Programação para Web I</span>
         </div>
 
-        <nav class="menu">
-            <a href="${pageContext.request.contextPath}/">Início</a>
+        <nav class="nav-links">
+            <a href="${pageContext.request.contextPath}/" class="active">Início</a>
             <a href="${pageContext.request.contextPath}/produtos">Produtos</a>
             <a href="${pageContext.request.contextPath}/carrinho">Carrinho</a>
+            <a href="${pageContext.request.contextPath}/login" class="btn btn-primary btn-sm">Entrar</a>
         </nav>
     </div>
 </header>
@@ -62,7 +63,7 @@
                     required>
             </div>
 
-            <button class="btn btn-primario btn-bloco" type="submit">
+            <button class="btn btn-primary btn-bloco" type="submit">
                 Entrar
             </button>
         </form>
@@ -73,7 +74,7 @@
     </section>
 </main>
 
-<footer>
+<footer class="footer">
     <div class="container">
         Programação para Web I
     </div>
