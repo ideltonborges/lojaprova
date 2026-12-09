@@ -24,6 +24,10 @@ public class PedidoServlet extends HttpServlet {
             throws ServletException, IOException {
 
         HttpSession session = request.getSession(false);
+        if (session == null) {
+            response.sendRedirect(request.getContextPath() + "/login");
+            return;
+        }
         Pedido pedido = (Pedido) session.getAttribute("pedidoConfirmado");
 
         if (pedido == null) {
@@ -41,6 +45,10 @@ public class PedidoServlet extends HttpServlet {
             throws ServletException, IOException {
 
         HttpSession session = request.getSession(false);
+        if (session == null) {
+            response.sendRedirect(request.getContextPath() + "/login");
+            return;
+        }
         Usuario usuario = (Usuario) session.getAttribute("usuarioLogado");
 
         @SuppressWarnings("unchecked")

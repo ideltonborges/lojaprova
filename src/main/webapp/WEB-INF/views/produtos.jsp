@@ -11,10 +11,15 @@
 <body>
     <header class="header">
         <div class="container nav-container">
-            <a href="${pageContext.request.contextPath}/" class="logo">TechStore</a>
+            <a href="${pageContext.request.contextPath}/" class="logo">Loja Web</a>
             <nav class="nav-links">
+                <a href="${pageContext.request.contextPath}/">Início</a>
                 <a href="${pageContext.request.contextPath}/produtos" class="active">Produtos</a>
                 <a href="${pageContext.request.contextPath}/carrinho">Carrinho</a>
+                <c:if test="${not empty sessionScope.usuarioLogado}">
+                    <span class="usuario-boas-vindas">Olá, <c:out value="${sessionScope.usuarioLogado.nome}" /></span>
+                    <a href="${pageContext.request.contextPath}/logout" class="btn btn-danger btn-sm">Sair</a>
+                </c:if>
             </nav>
         </div>
     </header>

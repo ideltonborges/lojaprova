@@ -1,0 +1,41 @@
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: .devcontainer/Dockerfile
+    working_dir: /workspace
+    command: >-
+      bash -lc 'until pg_isready -h db -U postgres -d loja; do sleep 2; done;
+      mvn -B -DskipTests package &&
+      cp target/loja-web-sessao.war /opt/tomcat/webapps/ROOT.war &&
+      exec /opt/tomcat/bin/catalina.sh run'
+    environment:
+      DB_URL: jdbc:postgresql://db:5432/loja
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+    volumes:
+      - ..:/workspace:cached
+    ports:
+      - "8080:8080"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: postgres:16
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: loja
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ../src/main/db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d loja"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  postgres-data:

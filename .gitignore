@@ -1,0 +1,11 @@
+# Java / Maven
+target/
+*.class
+
+# IDE
+.idea/
+.vscode/
+
+# Local server archives and runtime data
+apache-tomcat-*.tar.gz
+.DS_Store

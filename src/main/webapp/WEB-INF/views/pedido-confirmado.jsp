@@ -1,4 +1,3 @@
-<%@ page contentType="text/html;charset=UTF-8" language="java" %>
 <%@ taglib prefix="c" uri="http://java.sun.com/jsp/jstl/core" %>
 <%@ taglib prefix="fmt" uri="http://java.sun.com/jsp/jstl/fmt" %>
 <!DOCTYPE html>
@@ -10,7 +9,6 @@
     <link rel="stylesheet" href="${pageContext.request.contextPath}/assets/css/style.css">
 </head>
 <body>
-
 <header class="header">
     <div class="container nav-container">
         <div>
@@ -26,22 +24,15 @@
         </nav>
     </div>
 </header>
-
 <main class="container">
     <h1>Pedido confirmado!</h1>
     <div class="mensagem sucesso">
         Pedido nº <strong><c:out value="${pedido.id}" /></strong> registrado em
         <fmt:formatDate value="${pedido.dataHora}" pattern="dd/MM/yyyy HH:mm" timeZone="America/Sao_Paulo" />.
     </div>
-    <p>
-        Total: <strong><fmt:formatNumber value="${pedido.total}" type="currency" currencySymbol="R$ " /></strong>
-    </p>
+    <p>Total: <strong><fmt:formatNumber value="${pedido.total}" type="currency" currencySymbol="R$ " /></strong></p>
     <a href="${pageContext.request.contextPath}/produtos" class="btn btn-primary">Continuar comprando</a>
 </main>
-
-<footer class="footer">
-    <div class="container">Programação para Web I</div>
-</footer>
-
+<footer class="footer"><div class="container">Programação para Web I</div></footer>
 </body>
 </html>
