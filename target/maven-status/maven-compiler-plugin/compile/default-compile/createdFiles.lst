@@ -1,0 +1,10 @@
+br/edu/ifto/web/dao/ProdutoMemoriaRepository.class
+br/edu/ifto/web/model/Usuario.class
+br/edu/ifto/web/model/ItemCarrinho.class
+br/edu/ifto/web/servlet/LoginServlet.class
+br/edu/ifto/web/servlet/CarrinhoServlet.class
+br/edu/ifto/web/servlet/LogoutServlet.class
+br/edu/ifto/web/model/Produto.class
+br/edu/ifto/web/servlet/ProdutoServlet.class
+br/edu/ifto/web/dao/UsuarioMemoriaRepository.class
+br/edu/ifto/web/servlet/CarrinhoItemServlet.class

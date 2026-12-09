@@ -1,0 +1,10 @@
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/dao/ProdutoMemoriaRepository.java
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/dao/UsuarioMemoriaRepository.java
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/model/ItemCarrinho.java
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/model/Produto.java
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/model/Usuario.java
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/servlet/CarrinhoItemServlet.java
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/servlet/CarrinhoServlet.java
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/servlet/LoginServlet.java
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/servlet/LogoutServlet.java
+/home/labtec12/Downloads/loja-web-sessao-starter/src/main/java/br/edu/ifto/web/servlet/ProdutoServlet.java
