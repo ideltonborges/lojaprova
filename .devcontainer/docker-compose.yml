@@ -7,6 +7,7 @@ services:
     command: >-
       bash -lc 'until pg_isready -h db -U postgres -d loja; do sleep 2; done;
       mvn -B -DskipTests package &&
+      rm -rf /opt/tomcat/webapps/ROOT /opt/tomcat/webapps/ROOT.war &&
       cp target/loja-web-sessao.war /opt/tomcat/webapps/ROOT.war &&
       exec /opt/tomcat/bin/catalina.sh run'
     environment:
